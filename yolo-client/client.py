@@ -5,6 +5,7 @@ import cv2
 import numpy as np
 import json
 import time
+import sys
 
 from collections import deque
 from ultralytics import YOLO
@@ -14,24 +15,27 @@ from ultralytics import YOLO
 model = YOLO("../runs/train/exp/weights/best.pt")
 
 # comment out if using cpu-only
-model.to("cuda")
+# model.to("cuda")
 
+# this is current robot IP, but if it expires, send new one as command line arg
+IP = sys.argv[1] if len(sys.argv) > 1 else "172.17.12.241"
 
-SERVER_IP = "127.0.0.1"
-#SERVER_IP = "172.17.22.188"
+# for experimenting locally
+# SERVER_IP = "127.0.0.1"
+
+SERVER_IP = IP
 PORT = 5001
 
 # robot camera resolution
-#HEIGHT = 240
-#WIDTH = 320
+HEIGHT = 240
+WIDTH = 320
 
 # localhost camera resolution
-HEIGHT = 480
-WIDTH = 640
+# HEIGHT = 480
+# WIDTH = 640
 
 latest_frame = None
 running = True
-
 
 def recvall(conn, size):
     data = b""
