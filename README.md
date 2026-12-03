@@ -1,6 +1,6 @@
 # Training YOLO Model
 
-We are going to train a YOLO model.
+We are going to train a YOLO model. These are Windows instructions. For Linux or Mac, see README-Linux-old.md (it requires updating). Most things will be the same regardless.
 
 ## Installation
 
