@@ -12,9 +12,9 @@ Click Code → Download ZIP.
 
 Extract the ZIP file.
 
-Double-click setup.bat. This will take a while to download the necessary Python libraries. Once it is down, it should give you a message and the terminal should remain open. This terminal is where you will type your commands.
+Double-click `setup.bat`. This will take a while to download the necessary Python libraries. Once it is down, it should give you a message and the terminal should remain open. This terminal is where you will type your commands.
 
-
+If you accidentally close your terminal after everything has been installed, double click `start.bat` to reopen it. 
 
 
 ## Training Your Model
