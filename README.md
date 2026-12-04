@@ -83,6 +83,8 @@ If it is working well you can try the game. Run
 
 Try to avoid the UFOs and their attacks. 
 
+At this point, if you want to use your model to control the robot, speak to your instructor. 
+
 ### Advanced Training
 
 If you chose a high contrast object, your model is probably working quite well. But maybe you chose an object that is harder to identify and requires more training. We are going to record more data, but then use the model to help label the data. Rename the 'candidates' folder to 'candidates-old'. Rename 'dataset' to 'dataset-old'.
